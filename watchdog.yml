@@ -1,0 +1,6 @@
+# Checks run every 60 seconds. Only configure URLs you trust.
+services: []
+# Example:
+# services:
+#   - service: relay
+#     url: http://127.0.0.1:8000/status
